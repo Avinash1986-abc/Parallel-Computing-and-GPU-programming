@@ -82,10 +82,10 @@ In this project I measured both sides of that trade-off on real hardware. I set 
 
 | Sl. No. | Name | USN / Roll Number |
 |:-:|:--|:--|
-| 1 | `<Name>` | `<USN>` |
-| 2 | `<Name>` | `<USN>` |
-| 3 | `<Name>` | `<USN>` |
-| 4 | `<Name>` | `<USN>` |
+| 1 | Adarsh Walad | 01fe24bci |
+| 2 | Nilaksha Nath | 01fe24bci087 |
+| 3 | Bachu venkata siva jaideep | 01fe24bci084 |
+| 4 | Prathamesh Eedigi | 01fe24bci006 |
 
 ---
 
