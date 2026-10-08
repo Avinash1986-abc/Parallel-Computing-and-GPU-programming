@@ -85,7 +85,7 @@ In this project I measured both sides of that trade-off on real hardware. I set 
 | 1 | Adarsh Walad | 01fe24bci |
 | 2 | Nilaksha Nath | 01fe24bci087 |
 | 3 | Bachu venkata siva jaideep | 01fe24bci084 |
-| 4 | `<Prathamesh Eedigi>` | `<01fe24bci006>` |
+| 4 | Prathamesh Eedigi | 01fe24bci006 |
 
 ---
 
